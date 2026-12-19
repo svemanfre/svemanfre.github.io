@@ -61,7 +61,9 @@ equality requires some minority workers to enter less representative workplaces 
   </details>
 
 
+
+
 - <span class="paper-title">Generative AI and Gender Gaps in Employment: Evidence from Local Digital Capacity in Italy</span> (with [Alda Marchese](https://aldamarchese.github.io/research/) and [Paola Profeta](https://sites.google.com/view/paola-profeta))  
   *Awarded the VisitINPS Fellowship (2026)*
     
-
+- <span class="paper-title">Donating Through Taxes: A New Measure of Preferences</span> (with [Julia Cagé](https://juliacage.com/) and [Clémence Tricaud](https://www.clemence.tricaud.com/))
