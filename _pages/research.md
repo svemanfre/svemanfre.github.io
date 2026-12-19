@@ -59,5 +59,9 @@ equality requires some minority workers to enter less representative workplaces 
   How is economic disadvantage across generations reflected in children’s daily environments? I combine the Panel Study of Income Dynamics with the Child Development Supplement and Transition into Adulthood Supplement to link caregivers’ own childhood economic circumstances to minute-level time diaries for 3,330 children and to their later outcomes. The multigenerational structure allows me to distinguish disadvantage in the caregiver’s generation from poverty observed during the child’s own childhood, while the diaries separate the quantity of parental presence from the composition of children’s time. I find that disadvantaged parental origins are not associated with less parental presence: in the preferred specification, children with a poor-origin caregiver spend approximately 16 additional minutes per day with a parent present. This positive gradient is absent among poor-origin families whose children are never themselves observed poor, while larger parental-presence differences appear among children who experience poverty in their own generation. Finally, total parental presence is essentially unrelated to childhood cognition and later educational attainment, whereas whole-day human-capital-oriented activity is positively associated with both outcomes. The results show that intergenerational disadvantage is reflected not simply in how much time children spend with parents, but in the broader organization and composition of children’s daily environments.
   </div>
   </details>
+
+
+- <span class="paper-title">Generative AI and Gender Gaps in Employment: Evidence from Local Digital Capacity in Italy</span> (with [Alda Marchese](https://aldamarchese.github.io/research/) and [Paola Profeta](https://sites.google.com/view/paola-profeta))  
+  *Awarded the VisitINPS Fellowship (2026)*
     
 
