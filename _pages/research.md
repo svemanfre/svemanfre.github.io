@@ -33,14 +33,6 @@ author_profile: true
   </div>
   </details>
 
-- <span class="paper-title">Paying for Equality</span> (with [Gaia Dossi](https://sites.google.com/view/gaiadossi) and [Marta Morando](https://martamorando.com))
-  <details><summary>Abstract</summary>
-  <div class="abstract">
-  This paper argues that workplace equality may have a transition cost when underrepresentation itself is costly. If minority workers value representation in the workplace, then segregated workplaces can arise even with neutral employers. Moving toward equality requires some minority workers to enter less representative workplaces before those workplaces become attractive to others. This creates a private cost for early movers and generates a role for compensation, coordination, or policies that reduce the cost of being underrepresented.
-
-  </div>
-  </details>
-
 - <span class="paper-title">Always Available: Measuring the Cognitive Load of Motherhood</span> (with [Camille Landais](https://www.lse.ac.uk/people/camille-landais) and [Almudena Sevilla](https://www.lse.ac.uk/people/almudena-sevilla))
 
   <details>
@@ -58,9 +50,6 @@ author_profile: true
   How is economic disadvantage across generations reflected in children’s daily environments? I combine the Panel Study of Income Dynamics with the Child Development Supplement and Transition into Adulthood Supplement to link caregivers’ own childhood economic circumstances to minute-level time diaries for 3,330 children and to their later outcomes. The multigenerational structure allows me to distinguish disadvantage in the caregiver’s generation from poverty observed during the child’s own childhood, while the diaries separate the quantity of parental presence from the composition of children’s time. I find that disadvantaged parental origins are not associated with less parental presence: in the preferred specification, children with a poor-origin caregiver spend approximately 16 additional minutes per day with a parent present. This positive gradient is absent among poor-origin families whose children are never themselves observed poor, while larger parental-presence differences appear among children who experience poverty in their own generation. Finally, total parental presence is essentially unrelated to childhood cognition and later educational attainment, whereas whole-day human-capital-oriented activity is positively associated with both outcomes. The results show that intergenerational disadvantage is reflected not simply in how much time children spend with parents, but in the broader organization and composition of children’s daily environments.
   </div>
   </details>
-
-
-
 
 - <span class="paper-title">Generative AI and Gender Gaps in Employment: Evidence from Local Digital Capacity in Italy</span> (with [Alda Marchese](https://aldamarchese.github.io/research/) and [Paola Profeta](https://sites.google.com/view/paola-profeta))  
   *Awarded the VisitINPS Fellowship (2026)*
